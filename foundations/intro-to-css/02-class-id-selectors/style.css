@@ -1,1 +1,19 @@
-/* Add CSS Styling */
+.pink-bg.diff-font {
+    background-color: rgb(250, 197, 206);
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#blue-txt{
+    color: blue;
+    font-size: 36px;
+}
+
+.third{
+    font-size: 36px;
+}
+
+#fourth {
+    background-color: rgb(165, 255, 165);
+    font-size: 24px;
+    font-weight: 700;
+}
